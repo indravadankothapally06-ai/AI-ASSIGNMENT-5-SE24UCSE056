@@ -1,6 +1,6 @@
 # Artificial Intelligence - Coursework Repository
 
-**Author:** Krithik  
+**Author:** K.V.Indravadan reddy 
 **Program:** B.Tech (Computer Science & Engineering)
 
 ## Overview
